@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Normal Tools in Daily Life | Abhishek.Creation.com</title>
+<meta name="claude:search" content="A page of free everyday calculators: basic calculator, BMI, square, cube, factorial and square root. It has search, history, copy buttons and light and dark modes.">
+<meta name="description" content="Free online calculators: basic calculator, BMI, square, cube, factorial and square root. Smart tools for everyday calculations.">
+<meta property="og:title" content="Normal Tools in Daily Life">
+<meta property="og:description" content="Smart Tools for Everyday Calculations.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Normal Tools in Daily Life","applicationCategory":"UtilitiesApplication","operatingSystem":"Any"}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--a:#d9f5f0;--b:#ffeadd;--card:#fff;--ink:#102f33;--mute:#4a686b;--line:#c5ded9;--pri:#0f766e;--soft:#e9f7f4;--err:#b91c1c;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--a:#0c1c1f;--b:#241a26;--card:#152a2e;--ink:#eefaf8;--mute:#a5c4c2;--line:#2c4a4f;--pri:#2dd4bf;--soft:#1e3a3f;--err:#fca5a5}}
+:root[data-theme=dark]{color-scheme:dark;--a:#0c1c1f;--b:#241a26;--card:#152a2e;--ink:#eefaf8;--mute:#a5c4c2;--line:#2c4a4f;--pri:#2dd4bf;--soft:#1e3a3f;--err:#fca5a5}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{font:16px/1.5 Sora,system-ui,sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--a),var(--b)) fixed,var(--a)}
+header{position:sticky;top:env(safe-area-inset-top,0);z-index:9;background:var(--card);border-bottom:3px solid var(--pri)}
+.wrap{max-width:760px;margin:auto;padding:12px 16px}
+nav{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+nav b{margin-right:auto}a{color:var(--pri)}nav a{color:var(--ink);text-decoration:none}
+h1{font-size:clamp(2rem,7vw,3rem);line-height:1.15;font-weight:800}
+.hero{padding:28px 0 16px;text-align:center}.hero p,.mute,.f{color:var(--mute)}
+input,button{font:inherit;color:inherit;border:1px solid var(--line);border-radius:999px;padding:10px 16px;background:var(--card)}
+input{width:100%;min-width:0;margin:4px 0 10px;border-radius:8px}.hero input{border-radius:999px;margin-top:14px}
+button{cursor:pointer;background:var(--soft);transition:transform .15s}button:hover{transform:translateY(-2px)}
+.go{background:var(--pri);color:var(--card);font-weight:600}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.grid{display:flex;flex-direction:column;gap:16px;margin:16px 0;counter-reset:n}
+.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card{counter-increment:n;border-left:6px solid var(--pri)}
+h2{font-size:1.15rem;margin-bottom:8px}.card h2{border-bottom:1px dashed var(--line);padding-bottom:10px}
+.card h2::before{content:counter(n) ". ";color:var(--pri)}h2 span{margin-right:8px}
+.f{margin-bottom:12px}.row{display:flex;flex-wrap:wrap;gap:8px}
+.out{margin:12px 0 8px;padding:12px;background:var(--soft);border-radius:8px;font-weight:600;overflow-wrap:anywhere;max-height:150px;overflow:auto}
+.out:empty{display:none}.err{color:var(--err);margin-top:6px}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:8px}.keys button{border-radius:10px}
+.bar{display:flex;height:12px;border-radius:6px;overflow:hidden;margin-top:12px}.bar i{flex:1}
+.mark{height:16px;position:relative}.mark s{position:absolute;text-decoration:none;transform:translateX(-50%)}
+table{width:100%;border-collapse:collapse}td{padding:4px;border-bottom:1px solid var(--line)}tr.on{background:var(--soft);font-weight:600}
+.panel{margin-bottom:16px}#hist li{overflow-wrap:anywhere}
+footer{text-align:center;padding:24px 16px;color:var(--mute)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main">
+<b>🧮 Abhishek.Creation.com</b>
+<a href="#home">Home</a><a href="#tools">All Tools</a><a href="#about">About</a><a href="#contact">Contact</a>
+<button id="theme" aria-label="Switch light or dark mode">🌓</button>
+</nav></header>
+<main class="wrap">
+<section class="hero" id="home">
+<h1>Normal Tools in Daily Life</h1>
+<p>Smart Tools for Everyday Calculations.</p>
+<input id="search" type="search" placeholder="🔍 Search calculators, e.g. BMI" aria-label="Search calculators">
+</section>
+<section class="panel" id="intro"><h2>👋 Meet the creator</h2><p>I’m Abhishek Maurya, an 11th grade student. I’m making this website for normal daily life use, and I have basic Python knowledge. If you want to work with me, contact me on Instagram: <a href="https://www.instagram.com/_abhishek._0888/" target="_blank" rel="noopener" style="color:var(--pri)">_abhishek._0888</a></p></section>
+<section id="tools" class="grid" aria-label="All tools">
+<article class="card" data-k="normal basic add subtract multiply divide percentage">
+<h2><span>➗</span>Normal Calculator</h2>
+<p class="f">+ − × ÷ and %</p>
+<input id="exp" aria-label="Expression" placeholder="0" inputmode="decimal" autocomplete="off">
+<div class="keys" id="keys"></div>
+<p class="err" role="alert"></p><div class="out" aria-live="polite"></div>
+<div class="row"><button data-a="copy">📋 Copy result</button><button data-a="reset">Reset</button></div>
+</article>
+</section>
+<p id="none" class="panel" hidden>No calculator matches. Try “square”, “BMI” or “factorial”.</p>
+<section class="panel"><h2>🕘 Calculation history</h2><ul id="hist"></ul><button id="wipe">Clear history</button></section>
+<section class="panel" id="about"><h2>About</h2><p>Normal Tools in Daily Life offers quick, free calculators that run entirely in your browser.</p></section>
+<section class="panel" id="contact"><h2>Contact</h2><p>Questions or suggestions? Message me on Instagram: <a href="https://www.instagram.com/_abhishek._0888/" target="_blank" rel="noopener" style="color:var(--pri)">_abhishek._0888</a></p></section>
+</main>
+<footer><p>© 2026 Abhishek.Creation.com</p><p>Designed &amp; Developed by Abhishek</p><p>Making Everyday Calculations Easier!</p></footer>
+<script>
+const $=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const fmt=n=>{if(!isFinite(n))throw Error('That number is too large.');return String(+n.toPrecision(12))};
+const num=(v,name)=>{const n=Number(v);if(v.trim()===''||!isFinite(n))throw Error('Enter a valid '+name+'.');return n};
+const tools=[
+['bmi','⚖️','BMI Calculator','BMI = weight (kg) ÷ height (m)²',['Height (cm)','Weight (kg)'],([h,w])=>{h=num(h,'height');w=num(w,'weight');if(h<50||h>272)throw Error('Height must be 50 to 272 cm.');if(w<2||w>650)throw Error('Weight must be 2 to 650 kg.');const b=+(w/(h/100)**2).toFixed(1),i=b<18.5?0:b<25?1:b<30?2:3;return{text:`BMI ${b.toFixed(1)}: ${cats[i]}`,b,i}},'body mass index weight health'],
+['sq','²','Square Calculator','Number × Number',['Number'],([v])=>{const n=num(v,'number');return{text:`${n}² = ${fmt(n*n)}`}},'square power'],
+['cu','³','Cube Calculator','Number × Number × Number',['Number'],([v])=>{const n=num(v,'number');return{text:`${n}³ = ${fmt(n*n*n)}`}},'cube power'],
+['fa','❗','Factorial Calculator','n! = n × (n−1) × … × 1, and 0! = 1',['Whole number (0 to 1000)'],([v])=>{const n=num(v,'whole number');if(!Number.isInteger(n)||n<0||n>1000)throw Error('Enter a whole number from 0 to 1000.');let r=1n;for(let i=2n;i<=BigInt(n);i++)r*=i;return{text:`${n}! = ${r}`}},'factorial'],
+['rt','√','Square Root Calculator','√x',['Non-negative number'],([v])=>{const n=num(v,'number');if(n<0)throw Error('Enter zero or a positive number.');return{text:`√${n} = ${fmt(Math.sqrt(n))}`}},'square root']];
+const pos=(v,n)=>{const x=num(v,n);if(x<=0)throw Error(n[0].toUpperCase()+n.slice(1)+' must be more than zero.');return x};
+tools.push(
+['ci','⭕','Area of Circle','Area = π × r²',['Radius'],([r])=>{r=pos(r,'radius');return{text:`Area = ${fmt(Math.PI*r*r)}, circumference = ${fmt(2*Math.PI*r)}`}},'area circle radius geometry'],
+['re','▭','Area of Rectangle','Area = length × width',['Length','Width'],([l,w])=>({text:`Area = ${fmt(pos(l,'length')*pos(w,'width'))}`}),'area rectangle geometry'],
+['tr','🔺','Area of Triangle','Area = ½ × base × height',['Base','Height'],([b,h])=>({text:`Area = ${fmt(pos(b,'base')*pos(h,'height')/2)}`}),'area triangle geometry'],
+['py','📐','Pythagoras Theorem','c = √(a² + b²)',['Side a','Side b'],([a,b])=>({text:`Hypotenuse c = ${fmt(Math.hypot(pos(a,'side a'),pos(b,'side b')))}`}),'pythagoras hypotenuse right triangle'],
+['si','💰','Simple Interest','Interest = P × R × T ÷ 100',['Principal','Rate (% per year)','Time (years)'],([p,r,t])=>{p=pos(p,'principal');const i=p*pos(r,'rate')*pos(t,'time')/100;return{text:`Interest = ${fmt(i)}, total = ${fmt(p+i)}`}},'simple interest money'],
+['ft','📏','Feet to cm Converter','cm = (feet × 12 + inches) × 2.54',['Feet','Inches (optional)'],([f,i])=>{const a=num(f,'number of feet'),b=i.trim()===''?0:num(i,'number of inches');if(a<0||b<0)throw Error('Enter zero or a positive number.');return{text:`${a} ft ${b} in = ${fmt((a*12+b)*2.54)} cm`}},'foot feet cm convert length height']);
+
+tools.splice(3,0,...tools.splice(4,1));
+const cats=['Underweight','Normal weight','Overweight','Obesity'],cols=['#38bdf8','#22c55e','#f59e0b','#ef4444'];
+for(const[id,ic,title,f,fields,fn,k]of tools){
+const c=document.createElement('article');c.className='card';c.dataset.k=k;c.id=id;
+c.innerHTML=`<h2><span>${ic}</span>${title}</h2><p class="f">Formula: ${f}</p>`+fields.map(l=>`<label>${l}<input inputmode="decimal" autocomplete="off"></label>`).join('')+`<div class="row"><button class="go">Calculate</button><button data-a="clear">Clear</button><button data-a="reset">Reset</button></div><p class="err" role="alert"></p><div class="out" aria-live="polite"></div><button data-a="copy">📋 Copy result</button>`;
+if(id==='bmi')c.innerHTML+=`<div class="bar">${cols.map(x=>`<i style="background:${x}"></i>`).join('')}</div><div class="mark"><s hidden>▲</s></div><table>${['Below 18.5','18.5 – 24.9','25 – 29.9','30 and above'].map((r,i)=>`<tr><td>${cats[i]}</td><td>${r}</td></tr>`).join('')}</table><p class="mute">For adults. BMI is only a screening tool, not a diagnosis. Talk to a health professional about your health.</p>`;
+$('#tools').append(c);
+const inputs=$$('input',c);
+const run=save=>{const o=$('.out',c),e=$('.err',c);try{const r=fn(inputs.map(i=>i.value));e.textContent='';o.textContent=r.text;if(id==='bmi')chart(r);if(save)log(r.text)}catch(x){o.textContent='';e.textContent=x.message;if(id==='bmi')chart()}};
+$('.go',c).onclick=()=>run(true);
+inputs.forEach(i=>{i.onkeydown=e=>{if(e.key==='Enter')run(true)};
+if(id==='bmi'){i.oninput=()=>{if(inputs.every(x=>x.value))run(false);else{$('.out',c).textContent='';chart()}};i.onchange=()=>{if(inputs.every(x=>x.value))run(true)}}});
+}
+function chart(r){const m=$('#bmi .mark s');m.hidden=!r;if(r)m.style.left=(r.i+Math.min(.95,Math.max(.05,[(r.b-10)/8.5,(r.b-18.5)/6.5,(r.b-25)/5,(r.b-30)/10][r.i])))*25+'%';$$('#bmi tr').forEach((t,i)=>t.classList.toggle('on',!!r&&i===r.i))}
+function calc(s){const t=s.replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/\s/g,'').match(/\d*\.?\d+\.?|./g)||[];let p=0;
+const bad=()=>{throw Error('Check the expression, for example 25×4 or 200+10%.')};
+const factor=()=>{if(t[p]==='-'){p++;const f=factor();return{v:-f.v,pc:f.pc}}const v=Number(t[p++]);if(isNaN(v))bad();if(t[p]==='%'){p++;return{v:v/100,pc:true}}return{v}};
+const term=()=>{let a=factor();while(t[p]==='*'||t[p]==='/'){const op=t[p++],b=factor();if(op==='/'&&b.v===0)throw Error('You cannot divide by zero.');a={v:op==='*'?a.v*b.v:a.v/b.v}}return a};
+let r=term().v;while(t[p]==='+'||t[p]==='-'){const op=t[p++],b=term(),x=b.pc?r*b.v:b.v;r=op==='+'?r+x:r-x}
+if(p<t.length)bad();return fmt(r)}
+const exp=$('#exp'),first=exp.closest('.card');
+function equals(){const o=$('.out',first),e=$('.err',first);try{const r=calc(exp.value);o.textContent=`${exp.value} = ${r}`;e.textContent='';log(o.textContent)}catch(x){o.textContent='';e.textContent=x.message}}
+for(const k of ['C','⌫','%','÷',7,8,9,'×',4,5,6,'−',1,2,3,'+','00',0,'.','=']){const b=document.createElement('button');b.textContent=k;if(k==='=')b.className='go';if(k==='⌫')b.ariaLabel='Delete';
+b.onclick=()=>{if(k==='=')return equals();if(k==='C'){exp.value='';$('.out',first).textContent=$('.err',first).textContent=''}else if(k==='⌫')exp.value=exp.value.slice(0,-1);else exp.value+=k};$('#keys').append(b)}
+exp.onkeydown=e=>{if(e.key==='Enter')equals()};
+let history=[];try{const h=JSON.parse(localStorage.getItem('h'));if(Array.isArray(h))history=h}catch{}
+function draw(){$('#hist').replaceChildren(...(history.length?history:['No calculations yet. Your results will appear here.']).map(t=>{const l=document.createElement('li');l.textContent=t.length>120?t.slice(0,120)+'…':t;return l}))}
+function store(){try{localStorage.setItem('h',JSON.stringify(history))}catch{}draw()}
+function log(t){if(history[0]!==t)history=[t,...history].slice(0,20);store()}
+$('#wipe').onclick=()=>{history=[];store()};draw();
+$('#tools').addEventListener('click',async e=>{const b=e.target.closest('[data-a]');if(!b)return;const c=b.closest('.card'),a=b.dataset.a;
+if(a==='copy'){const t=$('.out',c).textContent;if(!t){$('.err',c).textContent='Calculate something first, then copy it.';return}try{await navigator.clipboard.writeText(t);b.textContent='✅ Copied'}catch{getSelection().selectAllChildren($('.out',c));b.textContent='Selected: copy it manually'}setTimeout(()=>b.textContent='📋 Copy result',1800);return}
+$$('input',c).forEach(i=>i.value='');$('.err',c).textContent='';
+if(a==='reset'){$('.out',c).textContent='';if(c.id==='bmi')chart()}});
+$('#search').oninput=e=>{const q=e.target.value.trim().toLowerCase();let n=0;$$('.card').forEach(c=>{c.hidden=!($('h2',c).textContent+c.dataset.k).toLowerCase().includes(q);if(!c.hidden)n++});$('#none').hidden=n>0};
+$('#theme').onclick=()=>{const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=d?'light':'dark'};
+</script>
+</body>
+</html>
